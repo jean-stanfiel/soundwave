@@ -1,0 +1,19 @@
+<h1>Actualizar Artista</h1>
+<div class="mb-3">
+    <label for="id" class="form-label">ID del Artista</label>
+    <input type="text" class="form-control" id="id" name="id" value="{{artista.id}}" readonly>
+</div>
+<div class="mb-3">
+    <label for="nombre" class="form-label">Nombre del Artista</label>
+    <input type="text" class="form-control" id="nombre" name="nombre" value="{{artista.nombre}}" required> 
+</div>
+<div class="mb-3">
+    <label for="genero" class="form-label">Género Musical</label>
+    <input type="text" class="form-control" id="genero" name="genero" value="{{artista.genero}}" required>
+</div>
+<div class="mb-3">
+    <label for="pais" class="form-label">País</label>
+    <input type="text" class="form-control" id="pais" name="pais" value="{{artista.pais}}" required>
+</div>
+<button type="submit" class="btn btn-primary w-100">Actualizar Artista</button>
+<a href="/soundwave" class="btn btn-secondary w-100 mt-2">Volver a Playlist</a>

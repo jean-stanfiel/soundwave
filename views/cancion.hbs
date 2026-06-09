@@ -1,0 +1,30 @@
+<h1 class="display-4 text-dark fw-bold mb-4">Agregar Canción al Artista {{artista.nombre}}</h1>
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-sm border-0 bg-light">
+                <div class="card-body">
+                    <form action="/soundwave/artistas/{{artista.id}}/canciones/agregar" method="POST">
+                        <div class="mb-3">
+                            <label for="titulo" class="form-label">Título de la Canción</label>
+                            <input type="text" class="form-control" id="titulo" name="titulo" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="album" class="form-label">Álbum</label>
+                            <input type="text" class="form-control" id="album" name="album" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="duracion" class="form-label">Duración (en segundos)</label>
+                            <input type="number" class="form-control" id="duracion" name="duracion" min="1" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="url" class="form-label">URL de la Canción (opcional)</label>
+                            <input type="url" class="form-control" id="url" name="url">
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Agregar Canción</button>
+                        <a href="/soundwave" class="btn btn-secondary w-100 mt-2">Volver a Playlist</a>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
